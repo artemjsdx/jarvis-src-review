@@ -1,3 +1,6 @@
+> [!WARNING]
+> **АРХИВНАЯ ВЕРСИЯ — УСТАРЕВШИЙ РЕПОЗИТОРИЙ.** Актуальный проект: [Jarvis](https://github.com/artemjsdx/Jarvis), ветка [`fix/edge-voice-locales`](https://github.com/artemjsdx/Jarvis/tree/fix/edge-voice-locales). Этот репозиторий сохранён для истории и старых наработок.
+
 # Jarvis
 
 Нативный голосовой ассистент для Android с агентским runtime (инструменты, песочница, терминал, память, ADB).
